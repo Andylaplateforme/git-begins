@@ -1,0 +1,5 @@
+pour cloner un repo : git clone [lien repo github ]
+
+Les 3 commandes pour push sont :  add // commmit et push
+
+la commande git pull permet de récupèrer les modifications du répo les plus récente 
