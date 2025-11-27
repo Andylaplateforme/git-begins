@@ -3,3 +3,6 @@ pour cloner un repo : git clone [lien repo github ]
 Les 3 commandes pour push sont :  add // commmit et push
 
 la commande git pull permet de récupèrer les modifications du répo les plus récente 
+
+commande pour crée une nouvelle branche : git branch add-create-branch-command
+commande pour switch de branche : git branch -M add-create-branch-command
